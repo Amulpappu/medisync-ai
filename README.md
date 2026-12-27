@@ -6,11 +6,17 @@ An AI-powered platform that **predicts medicine shortages before they happen**, 
 
 > Built for PromptWars × Technical Community University (Google for Developers × Hack2skill). Uses simulated data only; every action is a recommendation for authorised personnel.
 
-## The problem
+<p align="center"><picture><source media="(max-width: 600px)" srcset=".github/readme/short-phone.webp"><img src=".github/readme/short.webp" width="100%" alt="One hospital runs out of a medicine while another has it sitting unused, close to expiry. Predicts the date each medicine will run out. Finds stock that will expire before it is used. Suggests which facility should send it, and what to order."></picture></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-1-phone.webp"><img src=".github/readme/title-1.webp" width="100%" alt="A look inside"></picture></h3>
+
+<p align="center"><img src=".github/readme/look.webp" width="100%" alt="MediSync AI dashboard with sample stock data"></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-2-phone.webp"><img src=".github/readme/title-2.webp" width="100%" alt="The problem"></picture></h3>
 
 A hospital runs out of an essential medicine while a nearby facility has the same medicine sitting unused – sometimes about to expire. The medicine exists; it just isn't **visible, predicted or allocated** in time.
 
-## Features
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-3-phone.webp"><img src=".github/readme/title-3.webp" width="100%" alt="Features"></picture></h3>
 
 | # | Feature | How it works |
 |---|---------|--------------|
@@ -23,11 +29,24 @@ A hospital runs out of an essential medicine while a nearby facility has the sam
 
 The example from the brief is built in (Medicine X/Y/Z across Facilities A/B/C): the platform predicts **Facility A runs out of Medicine X in ~4–5 days**, finds **Facility B's Medicine X batch expiring before use**, and proposes moving it from B → A.
 
-## Tech stack
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-4-phone.webp"><img src=".github/readme/title-4.webp" width="100%" alt="Tech stack"></picture></h3>
 
 - **Next.js 15 (App Router) + TypeScript + React 19**
 - **Google Gemini API** (`generateContent`) for AI explanations · **Google Maps** route links · **Google Cloud Run** ready (Dockerfile)
 - **Zod** input validation · **Vitest** unit tests
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-5-phone.webp"><img src=".github/readme/title-5.webp" width="100%" alt="Security"></picture></h3>
+
+- Strict security headers (CSP, X-Frame-Options DENY, HSTS, nosniff, Referrer & Permissions policy)
+- API input validated with a strict Zod schema; body size capped; per-IP rate limit (10/min)
+- Gemini key stays server-side; the client only sends facility/medicine IDs – all numbers are recomputed on the server
+- No personal or patient data
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-6-phone.webp"><img src=".github/readme/title-6.webp" width="100%" alt="Accessibility"></picture></h3>
+
+Semantic landmarks, skip link, table captions and header scopes, labelled slider, `aria-live` AI answers, visible focus rings, colour **and** text for every risk state, reduced-motion support.
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-7-phone.webp"><img src=".github/readme/title-7.webp" width="100%" alt="For developers"></picture></h3>
 
 <details>
 <summary><b>Run locally</b></summary>
@@ -53,17 +72,6 @@ gcloud run deploy medisync-ai --source . --region asia-south1 --allow-unauthenti
 ```
 
 </details>
-
-## Security
-
-- Strict security headers (CSP, X-Frame-Options DENY, HSTS, nosniff, Referrer & Permissions policy)
-- API input validated with a strict Zod schema; body size capped; per-IP rate limit (10/min)
-- Gemini key stays server-side; the client only sends facility/medicine IDs – all numbers are recomputed on the server
-- No personal or patient data
-
-## Accessibility
-
-Semantic landmarks, skip link, table captions and header scopes, labelled slider, `aria-live` AI answers, visible focus rings, colour **and** text for every risk state, reduced-motion support.
 
 <details>
 <summary><b>Project structure</b></summary>
