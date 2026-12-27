@@ -1,5 +1,7 @@
 <p align="center"><img src=".github/readme/banner.webp" width="100%" alt="MediSync AI: Spots medicine shortages before they happen"></p>
 
+<p align="center"><a href="https://medisync-ai-kappa.vercel.app"><img src=".github/readme/live.webp" width="290" alt="Open the live site"></a></p>
+
 An AI-powered platform that **predicts medicine shortages before they happen**, flags stock that will **expire unused**, and recommends **redistribution between healthcare facilities** and **purchase orders** – with plain-language explanations powered by **Google Gemini**.
 
 > Built for PromptWars × Technical Community University (Google for Developers × Hack2skill). Uses simulated data only; every action is a recommendation for authorised personnel.
